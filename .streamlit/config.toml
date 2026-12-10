@@ -1,0 +1,19 @@
+# Configuração de segurança do Streamlit para o QuizArena.
+[server]
+# Só aceita conexões do próprio computador. Para abrir na rede, use um proxy com HTTPS.
+address = "localhost"
+headless = true
+enableXsrfProtection = true
+enableCORS = true
+enableStaticServing = false
+maxUploadSize = 1
+runOnSave = false
+fileWatcherType = "none"
+
+[client]
+# Não mostra stack traces (caminhos, SQL, código) no navegador.
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

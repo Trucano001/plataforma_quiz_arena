@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+quiz_arena.db
+quiz_arena.db-wal
+quiz_arena.db-shm
+quiz_arena.log
+__pycache__/
