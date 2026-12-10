@@ -100,8 +100,8 @@ Sem ela, o terminal não encontra o Python.
 
 **Opção A — com Git:**
 ```bash
-git clone https://github.com/SEU-USUARIO/QuizArena.git
-cd QuizArena
+git clone https://github.com/Trucano_001/plataforma_quiz_arena.git
+cd plataforma_quiz_arena
 ```
 
 **Opção B — sem Git:** na página do repositório, clique em **Code → Download ZIP**, extraia o arquivo e abra a pasta extraída no VS Code (**Arquivo → Abrir Pasta**).
